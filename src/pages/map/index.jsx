@@ -3,7 +3,7 @@ import { Card, Row, Col, Button, Space, Typography, message } from 'antd';
 import { EnvironmentOutlined, ReloadOutlined, HomeOutlined } from '@ant-design/icons';
 import { Link, useNavigate } from 'react-router-dom';
 import MapComponent from '../../components/map';
-import ChargingStationList from '../../components/ChargingStationList';
+import ChargingStationList from '../../components/chargingstation-list';
 import { useDispatch, useSelector } from 'react-redux';
 import { fetchStations } from '../../redux/slices/stationSlice';
 
